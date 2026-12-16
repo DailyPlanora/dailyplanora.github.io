@@ -144,3 +144,7 @@ videoheroes.tv, 212439, RESELLER, 064bc410192443d8
 flower-ads.com, fw0225, RESELLER
 xandr.com, 18033, RESELLER, f5ab79cb980f11d1
 triplelift.com, 14697, RESELLER, 6c33edb13117fd86
+video.unrulymedia.com, 592728597, RESELLER
+dauup.com, 34249, RESELLER, 4daba13e2b0dfd92
+anyclip.com, 001te00000miqe3iac, RESELLER
+triplelift.com, 424, RESELLER, 6c33edb13117fd86
